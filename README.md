@@ -1,6 +1,8 @@
 # Reality Check
 
-A tool designed to diagnose and optimize 3D models for AR compatibility on Apple devices. Reality Check analyzes `.fbx` and `.usdz` files, provides feedback on model performance, and suggests optimizations based on device specifications.
+A tool designed to diagnose and optimize 3D models for AR compatibility on Apple devices. Reality Check will analyze `.usdz` files, give feedback on model performance, and suggest fixes based on device specifications.
+
+This project is in the research stage. The features below are planned.
 
 ## Features
 
@@ -11,5 +13,7 @@ A tool designed to diagnose and optimize 3D models for AR compatibility on Apple
 - **Optimization Suggestions**: Recommends adjustments for better AR performance.
 
 - **Automated Troubleshooting**: Flags common issues that prevent models from displaying in AR.
+
+- **More File Formats (Future Scope)**: Adds support for `.fbx`, `.obj`, `.glb` and `.gltf` files.
 
 - **Machine Learning Integration (Future Scope)**: Leverages AI to improve optimization recommendations over time.
