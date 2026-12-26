@@ -17,3 +17,15 @@ This project is in the research stage. The features below are planned.
 - **More File Formats (Future Scope)**: Adds support for `.fbx`, `.obj`, `.glb` and `.gltf` files.
 
 - **Machine Learning Integration (Future Scope)**: Leverages AI to improve optimization recommendations over time.
+
+## Read a USDZ File
+
+`read_usdz.py` is the first working part. It reads a `.usdz` file directly with OpenUSD, without opening Blender, and lists its meshes, triangles, materials, textures and estimated texture memory.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python read_usdz.py model.usdz
+```
+
+Add `--json` to get the full report as data.
